@@ -1,0 +1,12 @@
+{
+  "name":"Rolling Wrench Command Center",
+  "short_name":"RW Command",
+  "start_url":"./index.html",
+  "display":"standalone",
+  "background_color":"#08090b",
+  "theme_color":"#0b0b0c",
+  "icons":[
+    {"src":"assets/badge-logo.jpeg","sizes":"192x192","type":"image/jpeg","purpose":"any maskable"},
+    {"src":"assets/badge-logo.jpeg","sizes":"512x512","type":"image/jpeg","purpose":"any maskable"}
+  ]
+}
